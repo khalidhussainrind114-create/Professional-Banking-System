@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "windows-qt6",
+      "displayName": "Windows Qt 6 Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_STANDARD": "17"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows-qt6",
+      "configurePreset": "windows-qt6"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "windows-qt6",
+      "configurePreset": "windows-qt6",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
